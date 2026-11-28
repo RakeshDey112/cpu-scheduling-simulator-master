@@ -1,0 +1,19 @@
+# Maven build outputs
+target/
+*.class
+
+# IntelliJ IDEA project files
+.idea/
+*.iml
+out/
+
+# NetBeans files
+nbproject/private/
+nbbuild/
+dist/
+nbdist/
+.nb-gradle/
+
+# OS generated files
+.DS_Store
+Thumbs.db
